@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Skyler Gallun - NYC Actor. SAG-AFTRA & AEA. Film, Television, and Theater.">
+<meta name="keywords" content="Skyler Gallun, Actor, NYC, SAG-AFTRA, AEA, Film, Television, Theater">
+<meta property="og:title" content="Skyler Gallun — Actor">
+<meta property="og:description" content="Skyler Gallun - NYC Actor. Film, Television, and Theater.">
+<meta property="og:url" content="https://www.skylergallun.com">
+<title>Skyler Gallun — Actor</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@300;400;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream: #F5F0E8;
+    --warm-white: #FAF7F2;
+    --charcoal: #1C1B18;
+    --dark: #111010;
+    --gold: #B8974A;
+    --gold-light: #D4AF6A;
+    --muted: #8A8479;
+    --border: rgba(184,151,74,0.25);
+    --serif: 'Playfair Display', Georgia, serif;
+    --light-serif: 'Cormorant Garamond', serif;
+    --mono: 'DM Mono', monospace;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--light-serif);
+    background: var(--dark);
+    color: var(--cream);
+    font-size: 17px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 1.25rem 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to bottom, rgba(17,16,16,0.95) 0%, transparent 100%);
+  }
+
+  .nav-logo {
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    letter-spacing: 0.15em;
+    color: var(--gold-light);
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--gold-light); }
+
+  .nav-badges {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .badge {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--border);
+    padding: 0.3rem 0.6rem;
+  }
+
+  .imdb-link {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    color: var(--gold);
+    text-decoration: none;
+    border: 1px solid var(--border);
+    padding: 0.4rem 0.8rem;
+    transition: border-color 0.2s;
+  }
+
+  .imdb-link:hover { border-color: var(--gold); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-image-side {
+    position: relative;
+    background: #0D0C0A;
+    overflow: hidden;
+  }
+
+  .hero-image-side::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, transparent 60%, var(--dark) 100%),
+                linear-gradient(to bottom, rgba(17,16,16,0.4) 0%, transparent 30%);
+  }
+
+  .hero-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    opacity: 0.85;
+    filter: sepia(15%) contrast(1.05);
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8rem 5rem 4rem 4rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-eyebrow {
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    width: 2.5rem;
+    height: 1px;
+    background: var(--gold);
+    display: block;
+  }
+
+  .hero-name {
+    font-family: var(--serif);
+    font-size: 5.5rem;
+    font-weight: 700;
+    line-height: 0.95;
+    color: var(--warm-white);
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-name em {
+    font-style: italic;
+    color: var(--gold-light);
+    font-weight: 400;
+  }
+
+  .hero-title {
+    font-family: var(--light-serif);
+    font-size: 1.3rem;
+    font-weight: 300;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+    margin-top: 1rem;
+  }
+
+  .hero-credits {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .hero-credit-item {
+    font-family: var(--light-serif);
+    font-size: 0.95rem;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .hero-credit-item strong {
+    color: var(--cream);
+    font-weight: 600;
+  }
+
+  .hero-credit-item::before {
+    content: '';
+    width: 4px;
+    height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .btn-primary {
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--dark);
+    background: var(--gold);
+    padding: 0.9rem 2rem;
+    text-decoration: none;
+    transition: background 0.3s;
+    display: inline-block;
+    cursor: pointer;
+    border: none;
+  }
+
+  .btn-primary:hover { background: var(--gold-light); }
+
+  .btn-secondary {
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--border);
+    padding: 0.9rem 2rem;
+    text-decoration: none;
+    transition: border-color 0.3s, color 0.3s;
+    display: inline-block;
+    cursor: pointer;
+    background: none;
+  }
+
+  .btn-secondary:hover { border-color: var(--gold); color: var(--gold-light); }
+
+  /* SECTION STRUCTURE */
+  section {
+    padding: 7rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-divider {
+    width: 100%;
+    height: 1px;
+    background: var(--border);
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+    max-width: 5rem;
+  }
+
+  h2.section-title {
+    font-family: var(--serif);
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--warm-white);
+    line-height: 1.1;
+    margin-bottom: 2.5rem;
+  }
+
+  /* RECENT WORK STRIP */
+  .recent-work-strip {
+    background: rgba(184,151,74,0.06);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 2.5rem 4rem;
+  }
+
+  .recent-work-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .recent-label {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .recent-divider {
+    width: 1px;
+    height: 2.5rem;
+    background: var(--border);
+    flex-shrink: 0;
+  }
+
+  .recent-text {
+    font-family: var(--light-serif);
+    font-size: 1rem;
+    color: var(--cream);
+    font-style: italic;
+  }
+
+  .recent-text a {
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+
+  /* BIOGRAPHY */
+  .bio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 6rem;
+    align-items: start;
+  }
+
+  .bio-image-wrap {
+    position: sticky;
+    top: 6rem;
+  }
+
+  .bio-image-wrap img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    filter: sepia(10%) contrast(1.03);
+  }
+
+  .bio-image-caption {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.75rem;
+    text-align: center;
+  }
+
+  .bio-text p {
+    font-family: var(--light-serif);
+    font-size: 1.15rem;
+    font-weight: 300;
+    color: rgba(245,240,232,0.85);
+    margin-bottom: 1.75rem;
+    line-height: 1.8;
+  }
+
+  .bio-training {
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--border);
+    padding-top: 2rem;
+  }
+
+  .training-label {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.25rem;
+  }
+
+  .training-item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.6rem;
+    font-family: var(--light-serif);
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+
+  .training-item strong { color: var(--cream); font-weight: 600; }
+
+  /* CREDITS */
+  .credits-section {
+    background: var(--charcoal);
+    padding: 7rem 4rem;
+  }
+
+  .credits-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .credits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin-top: 3rem;
+  }
+
+  .credit-card {
+    background: var(--charcoal);
+    padding: 2.5rem 2rem;
+    transition: background 0.3s;
+  }
+
+  .credit-card:hover { background: rgba(184,151,74,0.06); }
+
+  .credit-platform {
+    font-family: var(--mono);
+    font-size: 0.58rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+  }
+
+  .credit-title {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    color: var(--warm-white);
+    margin-bottom: 0.35rem;
+    line-height: 1.2;
+  }
+
+  .credit-role {
+    font-family: var(--light-serif);
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 1rem;
+  }
+
+  .credit-desc {
+    font-family: var(--light-serif);
+    font-size: 0.85rem;
+    color: rgba(138,132,121,0.8);
+    line-height: 1.6;
+  }
+
+  /* VIDEOS */
+  .videos-section {
+    padding: 7rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .videos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    margin-top: 3rem;
+  }
+
+  .video-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .video-embed {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: #0D0C0A;
+    border: 1px solid var(--border);
+    overflow: hidden;
+  }
+
+  .video-embed iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+  }
+
+  .video-label {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* RESUME */
+  .resume-section {
+    padding: 7rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .resume-text .section-label { margin-bottom: 1.5rem; }
+
+  .resume-preview {
+    border: 1px solid var(--border);
+    overflow: hidden;
+    position: relative;
+  }
+
+  .resume-preview img {
+    width: 100%;
+    display: block;
+    opacity: 0.9;
+    filter: sepia(5%);
+  }
+
+  .resume-overlay {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    background: linear-gradient(to top, rgba(17,16,16,0.9) 0%, transparent 100%);
+    padding: 2rem 1.5rem 1.5rem;
+    text-align: center;
+  }
+
+  .resume-download-btn {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--border);
+    padding: 0.7rem 1.5rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .resume-download-btn:hover {
+    background: var(--gold);
+    color: var(--dark);
+  }
+
+  /* CONTACT */
+  .contact-section {
+    background: var(--charcoal);
+    padding: 7rem 4rem;
+  }
+
+  .contact-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin-top: 3rem;
+  }
+
+  .contact-card {
+    border: 1px solid var(--border);
+    padding: 2.5rem 2.5rem;
+  }
+
+  .contact-type {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .contact-agency {
+    font-family: var(--serif);
+    font-size: 1.6rem;
+    color: var(--warm-white);
+    margin-bottom: 0.75rem;
+    line-height: 1.1;
+  }
+
+  .contact-detail {
+    font-family: var(--light-serif);
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin-bottom: 0.4rem;
+  }
+
+  .contact-detail a {
+    color: var(--gold-light);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .contact-detail a:hover { color: var(--cream); }
+
+  /* FOOTER */
+  footer {
+    padding: 2.5rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--border);
+  }
+
+  .footer-name {
+    font-family: var(--serif);
+    font-size: 1rem;
+    color: var(--muted);
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+  }
+
+  .footer-links a {
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--gold); }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav {
+      padding: 1rem 1.5rem;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .nav-links { display: none; }
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-image-side { height: 60vw; }
+    .hero-content { padding: 3rem 2rem; }
+    .hero-name { font-size: 3.5rem; }
+    .bio-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .bio-image-wrap { position: static; }
+    .credits-grid { grid-template-columns: 1fr; }
+    .videos-grid { grid-template-columns: 1fr; }
+    .resume-section { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 2rem; }
+    .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+    section, .videos-section { padding: 4rem 2rem; }
+    .credits-section, .contact-section { padding: 4rem 2rem; }
+    .recent-work-strip { padding: 2rem; }
+    footer { padding: 2rem; flex-direction: column; gap: 1.5rem; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Skyler Gallun</a>
+  <ul class="nav-links">
+    <li><a href="#biography">Biography</a></li>
+    <li><a href="#credits">Credits</a></li>
+    <li><a href="#resume">Photos & Resume</a></li>
+    <li><a href="#videos">Videos</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-badges">
+    <span class="badge">SAG-AFTRA</span>
+    <span class="badge">AEA</span>
+    <a href="https://www.imdb.com/name/nm6406794/" class="imdb-link" target="_blank">IMDb ↗</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-image-side">
+    <img class="hero-photo"
+      src="https://static.wixstatic.com/media/5d645d_e4e2ebca77574debbbfed6da35daad8f~mv2.jpg/v1/fill/w_1000,h_1400,al_c,q_80,enc_avif,quality_auto/YELLOWBELLYPHOTO%20-%20Skyler%20Gallun-7.jpg"
+      alt="Skyler Gallun" />
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">NYC Actor</div>
+    <h1 class="hero-name">Skyler<br><em>Gallun</em></h1>
+    <p class="hero-title">Film · Television · Theater</p>
+    <div class="hero-credits">
+      <div class="hero-credit-item"><strong>Dickinson</strong> — Apple TV+</div>
+      <div class="hero-credit-item"><strong>Ray Donovan</strong> — Showtime</div>
+      <div class="hero-credit-item"><strong>Reality Z</strong> — Netflix</div>
+      <div class="hero-credit-item"><strong>Williamstown Theatre Festival</strong></div>
+    </div>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-primary">Get in Touch</a>
+      <a href="#videos" class="btn-secondary">Watch Reel</a>
+    </div>
+  </div>
+</div>
+
+<!-- RECENT WORK STRIP -->
+<div class="recent-work-strip">
+  <div class="recent-work-inner">
+    <span class="recent-label">Recent Work</span>
+    <div class="recent-divider"></div>
+    <p class="recent-text">
+      Skyler recently performed in Tennessee Williams' <em>"Not About Nightingales"</em>
+      at <a href="https://www.wtfestival.org/main-events/not-about-nightingales/" target="_blank">Williamstown Theatre Festival ↗</a>
+    </p>
+  </div>
+</div>
+
+<!-- BIOGRAPHY -->
+<section id="biography">
+  <div class="bio-grid">
+    <div class="bio-image-wrap">
+      <img src="https://static.wixstatic.com/media/5d645d_6675846524714716865ce88075b039b5~mv2.jpg/v1/fill/w_800,h_1066,al_c,q_80,enc_avif,quality_auto/5d645d_6675846524714716865ce88075b039b5~mv2.jpg"
+        alt="Skyler Gallun" />
+      <p class="bio-image-caption">Skyler Gallun · NYC</p>
+    </div>
+    <div class="bio-text">
+      <div class="section-label">Biography</div>
+      <h2 class="section-title">Originally from Denver.<br>Now New York.</h2>
+      <p>Skyler Gallun is an actor originally from Denver, CO, now based in New York City. He holds a BFA from New York University's Tisch School of the Arts, where he trained in The Meisner Studio and The Royal Academy of Dramatic Art.</p>
+      <p>Skyler started acting at a very early age — playing Prince Eric in a children's production of <em>The Little Mermaid</em> at age five (because of his talent, not because he was the only boy in the class) — and has been acting ever since.</p>
+      <p>His television work includes a role in Season 1 of <em>Dickinson</em> on Apple TV+, a recurring role as Young Terry Donovan in Showtime's <em>Ray Donovan</em> and <em>Ray Donovan: The Movie</em>, and the voice of TK in Netflix's <em>Reality Z</em>. On stage, he most recently appeared in Tennessee Williams' <em>Not About Nightingales</em> at Williamstown Theatre Festival.</p>
+      <div class="bio-training">
+        <div class="training-label">Training</div>
+        <div class="training-item"><strong>NYU Tisch School of the Arts</strong> — BFA Acting</div>
+        <div class="training-item"><strong>The Meisner Studio</strong> — New York University</div>
+        <div class="training-item"><strong>Royal Academy of Dramatic Art</strong> — London</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CREDITS -->
+<div class="credits-section" id="credits">
+  <div class="credits-inner">
+    <div class="section-label">Selected Credits</div>
+    <h2 class="section-title">Film, Television<br>& Stage</h2>
+    <div class="credits-grid">
+      <div class="credit-card">
+        <div class="credit-platform">Apple TV+ · Series</div>
+        <div class="credit-title">Dickinson</div>
+        <div class="credit-role">Season 1, Episode 4</div>
+        <div class="credit-desc">Guest appearance in the critically acclaimed Apple TV+ period comedy-drama series.</div>
+      </div>
+      <div class="credit-card">
+        <div class="credit-platform">Showtime · Series + Film</div>
+        <div class="credit-title">Ray Donovan</div>
+        <div class="credit-role">Recurring — Young Terry Donovan</div>
+        <div class="credit-desc">Recurring role across the series and the follow-up feature film <em>Ray Donovan: The Movie</em>.</div>
+      </div>
+      <div class="credit-card">
+        <div class="credit-platform">Netflix · Series</div>
+        <div class="credit-title">Reality Z</div>
+        <div class="credit-role">Voice of TK</div>
+        <div class="credit-desc">Voice performance in the Brazilian Netflix zombie series adapted from Dead Set.</div>
+      </div>
+      <div class="credit-card">
+        <div class="credit-platform">Williamstown Theatre Festival · Stage</div>
+        <div class="credit-title">Not About Nightingales</div>
+        <div class="credit-role">Tennessee Williams</div>
+        <div class="credit-desc">Recent stage work at one of America's most prestigious summer theater festivals.</div>
+      </div>
+      <div class="credit-card">
+        <div class="credit-platform">Commercial &amp; Voiceover</div>
+        <div class="credit-title">Commercial Work</div>
+        <div class="credit-role">SAG-AFTRA</div>
+        <div class="credit-desc">Represented by Atlas Talent for commercial and voiceover work across national and regional campaigns.</div>
+      </div>
+      <div class="credit-card">
+        <div class="credit-platform">Digital</div>
+        <div class="credit-title">BuzzFeed</div>
+        <div class="credit-role">Life As A Teen</div>
+        <div class="credit-desc">Featured in BuzzFeed digital video content.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PHOTOS & RESUME -->
+<div class="resume-section" id="resume">
+  <div class="resume-text">
+    <div class="section-label">Photos & Resume</div>
+    <h2 class="section-title">Headshots &amp;<br>Résumé</h2>
+    <p style="font-family: var(--light-serif); font-size: 1.05rem; color: rgba(245,240,232,0.75); margin-bottom: 2rem; line-height: 1.8;">
+      View and download Skyler's current résumé and headshots below, or request materials directly via the contact section.
+    </p>
+    <a href="#contact" class="btn-secondary">Request Materials</a>
+  </div>
+  <div class="resume-preview">
+    <img src="https://static.wixstatic.com/media/5d645d_7d9c6d274f394bd5a862206ac866adb4~mv2.jpg/v1/crop/x_105,y_0,w_2339,h_3300/fill/w_800,h_1129,al_c,q_80,enc_avif,quality_auto/2025_09_22%20Gallun%2C%20Skyler%20resume%20copy.jpg"
+      alt="Skyler Gallun Resume" />
+    <div class="resume-overlay">
+      <a href="https://static.wixstatic.com/media/5d645d_7d9c6d274f394bd5a862206ac866adb4~mv2.jpg" class="resume-download-btn" target="_blank">View Full Resume ↗</a>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- VIDEOS -->
+<div class="videos-section" id="videos">
+  <div class="section-label">Videos</div>
+  <h2 class="section-title">Reel & Selected Work</h2>
+  <div class="videos-grid">
+    <div class="video-item">
+      <div class="video-embed">
+        <iframe src="https://player.vimeo.com/video/423398747?autoplay=0&muted=0&loop=0&byline=0&portrait=0&title=0"
+          allowfullscreen allow="fullscreen; picture-in-picture"></iframe>
+      </div>
+      <div class="video-label">Acting Reel</div>
+    </div>
+    <div class="video-item">
+      <div class="video-embed">
+        <iframe src="https://www.youtube.com/embed/diICvf-UEjc?wmode=transparent&autoplay=0&mute=0&theme=dark&controls=1"
+          allowfullscreen allow="fullscreen"></iframe>
+      </div>
+      <div class="video-label">Reel</div>
+    </div>
+    <div class="video-item">
+      <div class="video-embed">
+        <iframe src="https://www.youtube.com/embed/iSoxGmG3oEo?wmode=transparent&autoplay=0&mute=0&theme=dark&controls=1"
+          allowfullscreen allow="fullscreen"></iframe>
+      </div>
+      <div class="video-label">Juggling</div>
+    </div>
+    <div class="video-item">
+      <div class="video-embed">
+        <iframe src="https://player.vimeo.com/video/70051433?autoplay=0&muted=0&loop=0&byline=0&portrait=0&title=0"
+          allowfullscreen allow="fullscreen; picture-in-picture"></iframe>
+      </div>
+      <div class="video-label">BuzzFeed — Life as a Teen</div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="section-label">Representation</div>
+    <h2 class="section-title">Contact &amp;<br>Representation</h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-type">Commercial & Voiceover</div>
+        <div class="contact-agency">Atlas Talent</div>
+        <div class="contact-detail">
+          <a href="mailto:mike@atlastalent.com">mike@atlastalent.com</a>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-type">Film, TV & Theater</div>
+        <div class="contact-agency">Talent House</div>
+        <div class="contact-detail">212 957 5220</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Skyler Gallun</div>
+  <ul class="footer-links">
+    <li><a href="#biography">Biography</a></li>
+    <li><a href="#credits">Credits</a></li>
+    <li><a href="#videos">Videos</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://www.imdb.com/name/nm6406794/" class="imdb-link" target="_blank">IMDb ↗</a>
+</footer>
+
+</body>
+</html>
